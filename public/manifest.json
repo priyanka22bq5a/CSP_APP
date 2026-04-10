@@ -1,0 +1,17 @@
+{
+    "name": "EcoSaver - Electricity Saving Awareness",
+    "short_name": "EcoSaver",
+    "description": "Awareness and Implementation of Electricity Saving Methods in Rural Homes and Farms",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#0f172a",
+    "theme_color": "#10b981",
+    "orientation": "portrait-primary",
+    "icons": [
+        {
+            "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>",
+            "sizes": "any",
+            "type": "image/svg+xml"
+        }
+    ]
+}
